@@ -1,0 +1,15 @@
+{
+  "data": {
+    "items": [
+      {
+        "devicetype": "FOC",
+        "hasnew": true,
+        "version": "0.0.0",
+        "date": "1700000000000",
+        "size": "1",
+        "url": "http://invalid",
+        "md5": "00000000000000000000000000000000"
+      }
+    ]
+  }
+}
